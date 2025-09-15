@@ -1,3 +1,8 @@
+:root{
+    --main-color:#142343;
+}
+
+
 .custom-navbar{
     left:50% !important;
     transform:translateX(-50%) !important;
@@ -18,4 +23,29 @@
 .sidebar{
     transform: translateX(-100%);
     transition: all 0.3s;
+}
+
+.power-sound{
+    font-size: 10px;
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.per{
+    font-size: 10px;
+    background-color: rgb(227, 149, 149);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.anc{
+    font-size:15px; ;
+}
+
+.footer{
+    background: #142342;
 }

@@ -57,7 +57,9 @@
         <img src="https://techhunk.pk/cdn/shop/files/logo_1.png?v=1756293749&width=210" alt="" width="100px">
         <ul class="list-unstyled d-flex gap-4 m-0 d-none d-lg-flex">
             <li>Home</li>
+            <a href="./Earbuds.php" class="text-decoration-none text-white"  >
             <li>EarBuds</li>
+            </a>
             <li>Smart Watches</li>
             <li>Projectors</li>
             <li>Accessories</li>

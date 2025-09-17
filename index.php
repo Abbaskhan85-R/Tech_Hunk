@@ -56,6 +56,7 @@
      <i class="bi bi-list list-icon fs-2 d-block d-lg-none"></i>
         <img src="https://techhunk.pk/cdn/shop/files/logo_1.png?v=1756293749&width=210" alt="" width="100px">
         <ul class="list-unstyled d-flex gap-4 m-0 d-none d-lg-flex">
+          <a href="./index.php"></a>
             <li>Home</li>
             <a href="./Earbuds.php" class="text-decoration-none text-white"  >
             <li>EarBuds</li>
@@ -67,8 +68,12 @@
         </ul>
         <div class="d-flex gap-4">
             <i class="bi fs-4 bi-search"></i>
-            <i class="bi fs-4 bi-person"></i>
-            <i class="bi fs-4 bi-bag"></i>
+            <a href="./sign-in.php">
+            <i class="bi fs-4 bi-person text-white"></i>
+            </a>
+            <a href="./add-cart.php">
+            <i class="bi fs-4 bi-bag text-white"></i>
+            </a>
         </div>
     </nav>
 

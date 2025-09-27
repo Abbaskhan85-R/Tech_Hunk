@@ -188,11 +188,11 @@
         </div>
     </nav>
 
-     <?php
-    
-            $data = $_GET['data'];
-            $decode = json_decode($data);
-            
+    <?php
+
+    $data = $_GET['data'];
+    $decode = json_decode($data);
+
 
     ?>
 
@@ -206,7 +206,7 @@
                         <div class="product-gallery">
                             <div class="main-image shadow-sm">
                                 <!-- Replace src with your high-res product image -->
-                                <img id="mainImg" src="./product_images/<?php echo $decode->image?>" alt="TH Ultra Classic">
+                                <img id="mainImg" src="./product_images/<?php echo $decode->image ?>" alt="TH Ultra Classic">
                             </div>
                             <div class="d-flex flex-column align-items-center">
                                 <img class="thumb mb-2" src="" width="72" data-src="/mnt/data/screencapture-techhunk-pk-products-th-ultra-classic-smartwatch-2025-09-22-19_33_44.png">
@@ -235,18 +235,18 @@
 
                 <!-- RIGHT: product info -->
                 <div class="col-lg-6">
-                    <h2 class="fw-bold"><?php echo $decode->name?></h2>
+                    <h2 class="fw-bold"><?php echo $decode->name ?></h2>
                     <p class="mb-1 text-uppercase text-muted" style="font-size:12px">90Hz AMOLED DISPLAY | 5 GIFTS FREE</p>
 
                     <div class="d-flex align-items-center mb-3">
                         <div class="price">
-                        <span class="discounted_price">
-                            Rs. <?php echo $decode->discount_price?>
-                        </span>
-                        <span class="actual_price">
-                            <small><?php echo $decode->price?> </small>
-                    </span>
-                </div>
+                            <span class="discounted_price">
+                                Rs. <?php echo $decode->discount_price ?>
+                            </span>
+                            <span class="actual_price">
+                                <small><?php echo $decode->price ?> </small>
+                            </span>
+                        </div>
 
                     </div>
                     <div class="ms-3 badge-sale ">
@@ -278,19 +278,19 @@
 
                     <div class="d-flex flex-column gap-2 mb-4">
                         <button class="btn btn-outline-info flex-grow-1 rounded-pill p-3 my-2">Add to cart</button>
-                        <button class="btn flex-grow-1 rounded-pill p-3 text-white" style="background:#142343">Buy it now</button>
+                        <a href="./checkout.php?data=<?php echo urlencode($data)?>" class="btn text-decoration-none flex-grow-1 rounded-pill p-3 text-white" style="background:#142343">Buy it now</a>
                     </div>
 
-                        <!-- login offer -->
-                         <h5 class="text-secondary-emphasis my-3">
-                            Login to avail 10% more discount
-                            <a href="./register.php" class="text-primary text-decoration-none">Login</a>
-                         </h5>
+                    <!-- login offer -->
+                    <h5 class="text-secondary-emphasis my-3">
+                        Login to avail 10% more discount
+                        <a href="./register.php" class="text-primary text-decoration-none">Login</a>
+                    </h5>
 
-                         <p class="text-secondary">
-                            if you login this <?php echo $decode->name?> will cost you <span class="further_discount"></span>
-                         </p>
-                         
+                    <p class="text-secondary">
+                        if you login this <?php echo $decode->name ?> will cost you <span class="further_discount"></span>
+                    </p>
+
                     <div class="mb-4">
                         <h6 class="mb-2">Explore the <span class="text-primary">Specs</span></h6>
                         <p class="text-muted">Premium Square Titanium-Finish Body with 3 different 49mm straps offering a classy yet durable look. Water Resistant IP68.</p>
@@ -301,7 +301,7 @@
         </div>
     </section>
 
-   
+
 
     <!-- TABS: Overview / Review / Specs / FAQ -->
     <section class="py-4 bg-white">
@@ -440,14 +440,12 @@
         let actual_price = document.querySelector('.actual_price')
         let more_discount = document.querySelector('.further_discount')
 
-        let discount_more_price = discounted_price.innerHTML - ((10/100) * discounted_price.innerHTML)
+        let discount_more_price = discounted_price.innerHTML - ((10 / 100) * discounted_price.innerHTML)
         more_discount.innerHTML = `Rs. ${discount_more_price}`
 
 
-        let discountPercentage = ((actual_price.innerHTML - discounted_price.innerHTML)/actual_price.innerHTML) * 100
-
+        let discountPercentage = ((actual_price.innerHTML - discounted_price.innerHTML) / actual_price.innerHTML) * 100
         discount_text.innerHTML = `${discountPercentage}%`
-        
     </script>
 </body>
 
